@@ -13,6 +13,7 @@ Aquí guardo las herramientas que escribo en mi tiempo libre. Las notas sobre pr
 | [**cyberhound-pro**](https://github.com/jl-segurayuste/cyberhound-pro) | Auditoría continua de seguridad para redes y servidores Linux: descubrimiento, Nuclei, contenedores, código y corrección automática. Python · AGPL-3.0 |
 | [**vpn-manager**](https://github.com/jl-segurayuste/vpn-manager) | Panel web para administrar OpenVPN y WireGuard: accesos, conexiones, registros y paquete de alta disponibilidad. Python · FastAPI |
 | [**homelab-automation-toolkit**](https://github.com/jl-segurayuste/homelab-automation-toolkit) | Scripts y playbooks de sysadmin: OpenVPN/WireGuard, Ansible, Active Directory con PowerShell, hardening y copias. |
+| [**horas**](https://github.com/jl-segurayuste/horas) | Registro del tiempo real de trabajo, con pausas, tareas y un análisis de dónde se va la productividad. Linux, Windows y macOS · Python |
 | [**rhcsa-notes**](https://github.com/jl-segurayuste/rhcsa-notes) | Apuntes y ejercicios para la RHCSA, con lo que cambia entre RHEL 8, 9 y 10. |
 
 **Herramientas de línea de comandos**, todas en Python, con tests y CI:
