@@ -21,8 +21,9 @@ Aquí guardo las herramientas que escribo en mi tiempo libre. Las notas sobre pr
 - [quietfail](https://github.com/jl-segurayuste/quietfail): scripts, systemd, cron y pipelines que registran un error y aun así salen con código 0.
 - [pushward](https://github.com/jl-segurayuste/pushward): revisa cada commit antes de subirlo para que no se cuelen secretos ni datos personales.
 - [composeready](https://github.com/jl-segurayuste/composeready): comprueba que el servidor tiene lo que un `docker-compose.yml` da por supuesto.
-- [checkforge](https://github.com/jl-segurayuste/checkforge): varias auditorías de un repositorio en un solo informe, ampliable con plugins.
 - [diskwhy](https://github.com/jl-segurayuste/diskwhy): por qué ocupa tanto una carpeta y qué se puede borrar sin miedo.
-- [filewhy](https://github.com/jl-segurayuste/filewhy), [changewhy](https://github.com/jl-segurayuste/changewhy), [depweight](https://github.com/jl-segurayuste/depweight), [depexplain](https://github.com/jl-segurayuste/depexplain) y [staleif](https://github.com/jl-segurayuste/staleif): riesgos en ficheros, changelogs reales, uso real de dependencias, errores de importación y código muerto por versión de Python.
+- [filewhy](https://github.com/jl-segurayuste/filewhy): qué es de verdad un fichero aunque la extensión diga otra cosa, y qué riesgos tiene, sin abrirlo.
+
+Archivadas, ya sin mantenimiento: [checkforge](https://github.com/jl-segurayuste/checkforge), [changewhy](https://github.com/jl-segurayuste/changewhy), [depweight](https://github.com/jl-segurayuste/depweight), [depexplain](https://github.com/jl-segurayuste/depexplain) y [staleif](https://github.com/jl-segurayuste/staleif).
 
 Ahora mismo: preparando la RHCSA y después la RHCE.
